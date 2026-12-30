@@ -4,6 +4,8 @@
 
 A TUI plugin for OpenCode that shows MCP server status in the prompt footer of a session. OpenCode displays a similar indicator on the home screen only; this plugin provides it while a session is open.
 
+![MCP status in the session prompt footer](docs/mcp-status.png)
+
 ## Installation
 
 ### From GitHub
